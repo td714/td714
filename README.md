@@ -1,38 +1,34 @@
 # td
 
-Computer systems, software engineering, and research & development.
+**Computer systems engineering | Software development | Performance optimization**
 
-Graduate student at Keio University, Japan. Interested in understanding how computing systems work and building reliable, reusable software through measurement and testing.
+Graduate student at Keio University. I work across hardware and software, from real-time operating systems and processor verification to storage performance analysis and automation.
 
-## Technical interests
+## Engineering approach
 
-- Operating systems, real-time systems, and computer architecture
-- Embedded systems, FPGA, and storage systems
-- Software engineering, automation, and data visualization
-- AI-assisted development
+I identify constraints, formulate hypotheses, implement solutions, and evaluate them through reproducible experiments. My interests include predictable system behavior, performance under resource constraints, and reliable automation.
 
-## Technologies
+## Technical background
 
-C, C++, Python, Rust, JavaScript, Linux, Git, Verilog, VHDL, SystemC, SQL, MATLAB.
+| Area | Experience |
+| --- | --- |
+| Systems | Linux, RTOS, real-time scheduling, storage I/O |
+| Hardware | Processor architecture, FPGA, Verilog, VHDL, SystemC |
+| Software | C, C++, Python, Rust, JavaScript |
+| Evaluation | Benchmarking, trace analysis, SQL, MATLAB |
+| Tools | Git, Jenkins, Vivado |
 
-## Engineering principles
+## Portfolio
 
-- Define the problem and requirements before implementation.
-- Validate behavior with reproducible tests and measurements.
-- Prioritize reliability, maintainability, and reusability.
-- Document limitations and design decisions.
+- [Products](https://github.com/td714/products): software demonstrations and reproducible evaluations.
+- [Agents](https://github.com/td714/agents): AI-assisted engineering workflows.
 
-## Repository guide
+Projects are listed as completed only after verification. Research and employer-confidential material is excluded.
 
-Independent projects are maintained in separate repositories. This repository provides an overview and shared engineering conventions.
+## 日本語
 
-- [Engineering standards](docs/engineering-standards.md)
+慶應義塾大学大学院に所属し、ハードウェアとソフトウェアの両面からコンピュータシステムの性能・信頼性向上に取り組んでいます。リアルタイムOS、プロセッサの動作検証、ストレージ性能評価などを通じ、制約条件を整理し、仮説を立て、実装と計測によって検証する開発を重視しています。
 
-<details>
-<summary>日本語 / Japanese</summary>
+公開成果物では、課題設定、設計根拠、実装、再現可能な評価、制約を明示します。
 
-慶應義塾大学大学院に所属し、コンピュータシステムの研究開発に取り組んでいます。OS、組込みシステム、ストレージ、性能最適化、業務自動化、データ処理に関心があります。
-
-再現可能な検証と計測に基づき、信頼性・保守性・再利用性を重視して開発します。独立した成果物は個別のリポジトリで管理します。
-
-</details>
+[Engineering standards](docs/engineering-standards.md)
